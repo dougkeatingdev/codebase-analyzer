@@ -1,0 +1,81 @@
+{
+  "counts": {
+    "calls": 200000,
+    "distinct_impact_caller_files": 24,
+    "impact_callers": 24,
+    "largest_scc": 50000,
+    "recursive_sccs": 1,
+    "sccs": 2,
+    "symbols": 50001
+  },
+  "fixture": {
+    "expected_calls": 200000,
+    "expected_symbols": 50001,
+    "functions_per_module": 50,
+    "modules": 1000
+  },
+  "sample": {
+    "context_status": "ok",
+    "impact_truncated": true,
+    "search_status": "ok"
+  },
+  "timings": {
+    "bug_context": {
+      "p50_ms": 7.3117,
+      "p95_ms": 7.9761999999999995,
+      "runs": 7,
+      "samples_ms": [
+        7.6606,
+        7.6457,
+        7.9761999999999995,
+        7.3117,
+        5.757,
+        6.1681,
+        6.4263
+      ]
+    },
+    "build_ms": 4880.4166000000005,
+    "context": {
+      "p50_ms": 73.1599,
+      "p95_ms": 77.4213,
+      "runs": 7,
+      "samples_ms": [
+        73.1599,
+        77.4213,
+        76.1245,
+        69.1031,
+        72.3727,
+        74.5476,
+        62.525
+      ]
+    },
+    "impact": {
+      "p50_ms": 0.4552,
+      "p95_ms": 0.5027,
+      "runs": 7,
+      "samples_ms": [
+        0.4552,
+        0.49770000000000003,
+        0.48569999999999997,
+        0.4512,
+        0.5027,
+        0.43839999999999996,
+        0.3702
+      ]
+    },
+    "warm_search": {
+      "p50_ms": 0.0351,
+      "p95_ms": 0.0396,
+      "runs": 7,
+      "samples_ms": [
+        0.0351,
+        0.0375,
+        0.0337,
+        0.0396,
+        0.0396,
+        0.0292,
+        0.0317
+      ]
+    }
+  }
+}

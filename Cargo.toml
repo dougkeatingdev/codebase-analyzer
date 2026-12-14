@@ -1,0 +1,42 @@
+[package]
+name = "codebase-graph"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.90"
+description = "Local, evidence-backed source navigation and graph analysis for coding agents"
+repository = "https://github.com/dougkeatingdev/codebase-analyzer"
+readme = "README.md"
+default-run = "codegraph"
+
+[[bin]]
+name = "codegraph"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+blake3 = "1"
+clap = { version = "4.5", features = ["derive"] }
+getrandom = "0.3"
+ignore = "0.4"
+notify = "8.2"
+leiden-rs = { version = "0.8", default-features = false }
+rayon = "1"
+rmcp = { version = "3.13", default-features = false, features = ["server", "transport-io"] }
+schemars = "1"
+rusqlite = { version = "0.38", features = ["bundled", "fallible_uint"] }
+rustworkx-core = "0.18"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tiktoken-rs = "0.9"
+tokio = { version = "1", features = ["rt-multi-thread", "time", "sync", "macros"] }
+toml = { version = "0.9", default-features = false, features = ["parse", "serde", "std"] }
+tree-sitter = "0.25"
+tree-sitter-c-sharp = "0.23"
+tree-sitter-java = "0.23"
+tree-sitter-javascript = "0.25"
+tree-sitter-python = "0.25"
+tree-sitter-rust = "0.24"
+tree-sitter-typescript = "0.23"
+
+[dev-dependencies]
+tempfile = "3"

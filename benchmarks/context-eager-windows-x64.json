@@ -1,0 +1,81 @@
+{
+  "counts": {
+    "calls": 200000,
+    "distinct_impact_caller_files": 24,
+    "impact_callers": 24,
+    "largest_scc": 50000,
+    "recursive_sccs": 1,
+    "sccs": 2,
+    "symbols": 50001
+  },
+  "fixture": {
+    "expected_calls": 200000,
+    "expected_symbols": 50001,
+    "functions_per_module": 50,
+    "modules": 1000
+  },
+  "sample": {
+    "context_status": "ok",
+    "impact_truncated": true,
+    "search_status": "ok"
+  },
+  "timings": {
+    "bug_context": {
+      "p50_ms": 24.0485,
+      "p95_ms": 25.6576,
+      "runs": 7,
+      "samples_ms": [
+        18.0367,
+        24.0485,
+        24.459600000000002,
+        24.645899999999997,
+        22.4574,
+        23.5503,
+        25.6576
+      ]
+    },
+    "build_ms": 4972.0148,
+    "context": {
+      "p50_ms": 69.8604,
+      "p95_ms": 76.1449,
+      "runs": 7,
+      "samples_ms": [
+        71.93180000000001,
+        67.9737,
+        67.6457,
+        69.8604,
+        72.5664,
+        63.775,
+        76.1449
+      ]
+    },
+    "impact": {
+      "p50_ms": 0.5391,
+      "p95_ms": 0.6426000000000001,
+      "runs": 7,
+      "samples_ms": [
+        0.6047,
+        0.37139999999999995,
+        0.4674,
+        0.5308,
+        0.618,
+        0.6426000000000001,
+        0.5391
+      ]
+    },
+    "warm_search": {
+      "p50_ms": 0.0491,
+      "p95_ms": 0.06810000000000001,
+      "runs": 7,
+      "samples_ms": [
+        0.058499999999999996,
+        0.0331,
+        0.048600000000000004,
+        0.0491,
+        0.056,
+        0.06810000000000001,
+        0.0474
+      ]
+    }
+  }
+}

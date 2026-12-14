@@ -1,0 +1,23 @@
+# Local indexes contain source snapshots.
+.codegraph/
+
+# Build products, dependencies and benchmark scratch files
+target/
+node_modules/
+/tmp/
+__pycache__/
+*.py[cod]
+.venv/
+
+# Machine-specific configuration
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.vs/
+*.user
+*.suo
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,255 @@
+{
+  "suite": "pilot1",
+  "binary_sha256": "6421dbb8ba0ef156220cf7e46f43d86a41c62f0967d01685b276399402d56a0e",
+  "totals": {
+    "plain": {
+      "actions": 13,
+      "elapsed_ms": 35703,
+      "tool_tokens": 1941,
+      "off_target_source_reads": 0,
+      "checks": 24,
+      "regressions": 0,
+      "errors": 0,
+      "successful_repairs": 3,
+      "mcp_calls": 0
+    },
+    "optional": {
+      "actions": 12,
+      "elapsed_ms": 33202,
+      "tool_tokens": 1983,
+      "off_target_source_reads": 0,
+      "checks": 24,
+      "regressions": 0,
+      "errors": 0,
+      "successful_repairs": 3,
+      "mcp_calls": 0
+    },
+    "first": {
+      "actions": 9,
+      "elapsed_ms": 28773,
+      "tool_tokens": 2134,
+      "off_target_source_reads": 0,
+      "checks": 24,
+      "regressions": 0,
+      "errors": 0,
+      "successful_repairs": 3,
+      "mcp_calls": 3
+    }
+  },
+  "trials": [
+    {
+      "task": "distance",
+      "mode": "plain",
+      "actions": 3,
+      "elapsed_ms": 9426,
+      "errors": 0,
+      "off_target_source_reads": 0,
+      "operations": {
+        "edit": 1,
+        "find": 1,
+        "read": 1
+      },
+      "request_tokens": 94,
+      "response_tokens": 983,
+      "source_files": [
+        "src/lib.rs"
+      ],
+      "tool_tokens": 1077,
+      "compiled": true,
+      "fixed": true,
+      "regressions": 0,
+      "checks": 8
+    },
+    {
+      "task": "distance",
+      "mode": "optional",
+      "actions": 3,
+      "elapsed_ms": 9127,
+      "errors": 0,
+      "off_target_source_reads": 0,
+      "operations": {
+        "edit": 1,
+        "find": 1,
+        "read": 1
+      },
+      "request_tokens": 84,
+      "response_tokens": 989,
+      "source_files": [
+        "src/lib.rs"
+      ],
+      "tool_tokens": 1073,
+      "compiled": true,
+      "fixed": true,
+      "regressions": 0,
+      "checks": 8
+    },
+    {
+      "task": "distance",
+      "mode": "first",
+      "actions": 2,
+      "elapsed_ms": 7366,
+      "errors": 0,
+      "off_target_source_reads": 0,
+      "operations": {
+        "edit": 1,
+        "mcp": 1
+      },
+      "request_tokens": 99,
+      "response_tokens": 548,
+      "source_files": [
+        "src/lib.rs"
+      ],
+      "tool_tokens": 647,
+      "compiled": true,
+      "fixed": true,
+      "regressions": 0,
+      "checks": 8
+    },
+    {
+      "task": "ignore",
+      "mode": "plain",
+      "actions": 5,
+      "elapsed_ms": 13891,
+      "errors": 0,
+      "off_target_source_reads": 0,
+      "operations": {
+        "edit": 1,
+        "find": 1,
+        "list": 1,
+        "read": 2
+      },
+      "request_tokens": 61,
+      "response_tokens": 617,
+      "source_files": [
+        "src/gitignore.rs"
+      ],
+      "tool_tokens": 678,
+      "compiled": true,
+      "fixed": true,
+      "regressions": 0,
+      "checks": 8
+    },
+    {
+      "task": "ignore",
+      "mode": "optional",
+      "actions": 4,
+      "elapsed_ms": 10475,
+      "errors": 0,
+      "off_target_source_reads": 0,
+      "operations": {
+        "edit": 1,
+        "find": 1,
+        "read": 2
+      },
+      "request_tokens": 55,
+      "response_tokens": 669,
+      "source_files": [
+        "src/gitignore.rs"
+      ],
+      "tool_tokens": 724,
+      "compiled": true,
+      "fixed": true,
+      "regressions": 0,
+      "checks": 8
+    },
+    {
+      "task": "ignore",
+      "mode": "first",
+      "actions": 4,
+      "elapsed_ms": 13263,
+      "errors": 0,
+      "off_target_source_reads": 0,
+      "operations": {
+        "edit": 1,
+        "find": 1,
+        "mcp": 1,
+        "read": 1
+      },
+      "request_tokens": 70,
+      "response_tokens": 852,
+      "source_files": [
+        "src/gitignore.rs"
+      ],
+      "tool_tokens": 922,
+      "compiled": true,
+      "fixed": true,
+      "regressions": 0,
+      "checks": 8
+    },
+    {
+      "task": "orders",
+      "mode": "plain",
+      "actions": 5,
+      "elapsed_ms": 12386,
+      "errors": 0,
+      "off_target_source_reads": 0,
+      "operations": {
+        "edit": 1,
+        "list": 1,
+        "read": 3
+      },
+      "request_tokens": 45,
+      "response_tokens": 141,
+      "source_files": [
+        "discount.ts",
+        "index.ts",
+        "orders.ts"
+      ],
+      "tool_tokens": 186,
+      "compiled": true,
+      "fixed": true,
+      "regressions": 0,
+      "checks": 8
+    },
+    {
+      "task": "orders",
+      "mode": "optional",
+      "actions": 5,
+      "elapsed_ms": 13600,
+      "errors": 0,
+      "off_target_source_reads": 0,
+      "operations": {
+        "edit": 1,
+        "list": 1,
+        "read": 3
+      },
+      "request_tokens": 45,
+      "response_tokens": 141,
+      "source_files": [
+        "discount.ts",
+        "index.ts",
+        "orders.ts"
+      ],
+      "tool_tokens": 186,
+      "compiled": true,
+      "fixed": true,
+      "regressions": 0,
+      "checks": 8
+    },
+    {
+      "task": "orders",
+      "mode": "first",
+      "actions": 3,
+      "elapsed_ms": 8144,
+      "errors": 0,
+      "off_target_source_reads": 0,
+      "operations": {
+        "edit": 1,
+        "mcp": 1,
+        "read": 1
+      },
+      "request_tokens": 44,
+      "response_tokens": 521,
+      "source_files": [
+        "discount.ts",
+        "orders.test.ts",
+        "orders.ts"
+      ],
+      "tool_tokens": 565,
+      "compiled": true,
+      "fixed": true,
+      "regressions": 0,
+      "checks": 8
+    }
+  ]
+}

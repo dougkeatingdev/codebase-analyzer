@@ -1,0 +1,50 @@
+{
+  "pristine": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "seeded": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "pilot1/plain": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "pilot1/optional": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "pilot1/first": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "pilot2/plain": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "pilot2/optional": [
+    false,
+    false,
+    false,
+    false
+  ],
+  "pilot2/first": [
+    true,
+    true,
+    true,
+    true
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "codegraph-checker",
+  "private": true,
+  "description": "Optional TypeScript compiler for the Rust indexer",
+  "dependencies": {
+    "typescript": "5.9.3"
+  }
+}

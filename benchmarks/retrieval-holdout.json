@@ -1,0 +1,14 @@
+[
+  {"project":"rayon-1.12.0","query":"heapsort","keys":["src/slice/sort.rs#heapsort","src/slice/sort.rs#recurse","src/slice/sort.rs#tests.test_heapsort"]},
+  {"project":"rayon-1.12.0","query":"parallel quicksort pivot choice on repeated values","keys":["src/slice/sort.rs#choose_pivot","src/slice/sort.rs#recurse","src/slice/sort.rs#par_quicksort"]},
+  {"project":"rayon-1.12.0","query":"split for merge with unequal slices","keys":["src/slice/sort.rs#split_for_merge","src/slice/sort.rs#par_merge","src/slice/sort.rs#tests.test_split_for_merge"]},
+  {"project":"rayon-1.12.0","query":"src/slice/sort.rs#par_mergesort","keys":["src/slice/sort.rs#par_mergesort","src/slice/sort.rs#merge_recurse","src/slice/sort.rs#par_merge"]},
+  {"project":"serde_json-1.0.157","query":"parse_unicode_escape","keys":["src/read.rs#parse_unicode_escape","src/read.rs#parse_escape","src/read.rs#push_wtf8_codepoint"]},
+  {"project":"serde_json-1.0.157","query":"invalid escape at end of input","keys":["src/read.rs#parse_escape","src/read.rs#next_or_eof","src/read.rs#ignore_escape"]},
+  {"project":"serde_json-1.0.157","query":"format_escaped_str","keys":["src/ser.rs#format_escaped_str","src/ser.rs#format_escaped_str_contents"]},
+  {"project":"serde_json-1.0.157","query":"decode four hex digits non hexadecimal input","keys":["src/read.rs#decode_four_hex_digits","src/read.rs#HEX0","src/read.rs#HEX1"]},
+  {"project":"blake3-1.8.9","query":"keyed_hash","keys":["src/lib.rs#keyed_hash","src/lib.rs#hash_all_at_once","src/lib.rs#compress_subtree_to_parent_node"]},
+  {"project":"blake3-1.8.9","query":"hex encoding decoding digest","keys":["src/lib.rs#Hash.from_hex","src/lib.rs#Hash.to_hex","src/test.rs#test_hex_encoding_decoding"]},
+  {"project":"blake3-1.8.9","query":"largest power of two subtree boundary","keys":["src/lib.rs#largest_power_of_two_leq","src/lib.rs#Hasher.update_with_join","src/test.rs#test_largest_power_of_two_leq"]},
+  {"project":"blake3-1.8.9","query":"OutputReader.fill_one_block","keys":["src/lib.rs#OutputReader.fill_one_block","src/lib.rs#OutputReader.fill","src/lib.rs#Output.root_output_block"]}
+]

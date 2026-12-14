@@ -1,0 +1,67 @@
+{
+  "counts": {
+    "calls": 200000,
+    "distinct_impact_caller_files": 24,
+    "impact_callers": 24,
+    "largest_scc": 50000,
+    "recursive_sccs": 1,
+    "sccs": 2,
+    "symbols": 50001
+  },
+  "fixture": {
+    "expected_calls": 200000,
+    "expected_symbols": 50001,
+    "functions_per_module": 50,
+    "modules": 1000
+  },
+  "sample": {
+    "context_status": "ok",
+    "impact_truncated": true,
+    "search_status": "ok"
+  },
+  "timings": {
+    "build_ms": 3668.9258000000004,
+    "context": {
+      "p50_ms": 54.4039,
+      "p95_ms": 56.2656,
+      "runs": 7,
+      "samples_ms": [
+        54.8103,
+        54.2963,
+        53.2604,
+        54.4039,
+        54.5781,
+        54.369800000000005,
+        56.2656
+      ]
+    },
+    "impact": {
+      "p50_ms": 0.3903,
+      "p95_ms": 0.4672,
+      "runs": 7,
+      "samples_ms": [
+        0.3903,
+        0.4672,
+        0.38989999999999997,
+        0.3679,
+        0.38489999999999996,
+        0.4435,
+        0.4204
+      ]
+    },
+    "warm_search": {
+      "p50_ms": 0.0458,
+      "p95_ms": 0.0586,
+      "runs": 7,
+      "samples_ms": [
+        0.0439,
+        0.0586,
+        0.041999999999999996,
+        0.0458,
+        0.0443,
+        0.0507,
+        0.0468
+      ]
+    }
+  }
+}

@@ -1,0 +1,272 @@
+{
+  "1200": {
+    "Auto": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.515,
+      "mean_recall": 0.988,
+      "mean_tokens": 1063.225,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 25
+    },
+    "Connected": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.484,
+      "mean_recall": 0.933,
+      "mean_tokens": 1072.45,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 24
+    },
+    "Diverse": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.466,
+      "mean_recall": 0.904,
+      "mean_tokens": 1061.7,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 24
+    },
+    "Full": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.457,
+      "mean_recall": 0.887,
+      "mean_tokens": 1052.925,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 24
+    },
+    "Lexical": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.271,
+      "mean_recall": 0.68,
+      "mean_tokens": 1034.3,
+      "primary_first": 33,
+      "primary_found": 38,
+      "primary_with_source": 38,
+      "tests_found": 19
+    },
+    "Local": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.515,
+      "mean_recall": 0.988,
+      "mean_tokens": 1061.8,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 25
+    },
+    "PageRank": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.493,
+      "mean_recall": 0.95,
+      "mean_tokens": 1073.6,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 24
+    },
+    "Traversal": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.505,
+      "mean_recall": 0.967,
+      "mean_tokens": 1061.2,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 24
+    }
+  },
+  "2000": {
+    "Auto": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.362,
+      "mean_recall": 1.0,
+      "mean_tokens": 1624.9,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 26
+    },
+    "Connected": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.352,
+      "mean_recall": 0.967,
+      "mean_tokens": 1628.375,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 26
+    },
+    "Diverse": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.346,
+      "mean_recall": 0.95,
+      "mean_tokens": 1629.425,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 26
+    },
+    "Full": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.34,
+      "mean_recall": 0.929,
+      "mean_tokens": 1626.075,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 25
+    },
+    "Lexical": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.201,
+      "mean_recall": 0.768,
+      "mean_tokens": 1641.4,
+      "primary_first": 33,
+      "primary_found": 39,
+      "primary_with_source": 39,
+      "tests_found": 21
+    },
+    "Local": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.362,
+      "mean_recall": 1.0,
+      "mean_tokens": 1625.15,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 26
+    },
+    "PageRank": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.36,
+      "mean_recall": 0.992,
+      "mean_tokens": 1630.475,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 26
+    },
+    "Traversal": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.361,
+      "mean_recall": 0.992,
+      "mean_tokens": 1621.75,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 26
+    }
+  },
+  "600": {
+    "Auto": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.763,
+      "mean_recall": 0.855,
+      "mean_tokens": 533.15,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 22
+    },
+    "Connected": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.733,
+      "mean_recall": 0.805,
+      "mean_tokens": 518.575,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 16
+    },
+    "Diverse": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.71,
+      "mean_recall": 0.768,
+      "mean_tokens": 513.125,
+      "primary_first": 33,
+      "primary_found": 39,
+      "primary_with_source": 39,
+      "tests_found": 20
+    },
+    "Full": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.708,
+      "mean_recall": 0.768,
+      "mean_tokens": 514.875,
+      "primary_first": 33,
+      "primary_found": 39,
+      "primary_with_source": 39,
+      "tests_found": 20
+    },
+    "Lexical": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.443,
+      "mean_recall": 0.613,
+      "mean_tokens": 529.5,
+      "primary_first": 33,
+      "primary_found": 36,
+      "primary_with_source": 36,
+      "tests_found": 17
+    },
+    "Local": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.729,
+      "mean_recall": 0.839,
+      "mean_tokens": 539.8,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 22
+    },
+    "PageRank": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.735,
+      "mean_recall": 0.805,
+      "mean_tokens": 516.2,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 17
+    },
+    "Traversal": {
+      "cases": 40,
+      "labeled_tests": 26,
+      "mean_precision": 0.721,
+      "mean_recall": 0.805,
+      "mean_tokens": 526.475,
+      "primary_first": 33,
+      "primary_found": 40,
+      "primary_with_source": 40,
+      "tests_found": 18
+    }
+  }
+}

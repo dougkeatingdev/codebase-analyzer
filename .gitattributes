@@ -1,0 +1,5 @@
+# Keep source byte offsets and fixture hashes consistent across checkouts.
+* text=auto eol=lf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+*.pdf binary

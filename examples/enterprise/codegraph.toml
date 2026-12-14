@@ -1,0 +1,7 @@
+[[external_clients]]
+module = "example.messaging"
+class = "Publisher"
+method = "publish"
+category = "queue"
+client = "orders-bus"
+target_argument = 0
